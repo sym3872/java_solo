@@ -4,7 +4,7 @@ import java.util.Arrays;
 
 public class EX {
     public static void main(String[] args) {
-        int[] numbers = {35, 10, 50, 20, 40};
+        int[] numbers = {35, 10, 50, 20, 47};
 
         System.out.println("배열 전체: " + Arrays.toString(numbers));
         System.out.println("배열 길이: " + numbers.length);
